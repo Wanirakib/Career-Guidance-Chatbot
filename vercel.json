@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "careerBot.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "careerBot.py"
+    }
+  ]
+}
